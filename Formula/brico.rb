@@ -5,21 +5,21 @@
 class Brico < Formula
   desc "CLI Brico"
   homepage "https://github.com/PETITJEAN-SAS/brico-cli"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.1/brico_0.1.1_darwin_amd64.tar.gz"
-      sha256 "f85ee2f11ba58b4bb34d0417778c55f50ee307fd8979aab2dfc9291dda081b44"
+      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.2/brico_0.1.2_darwin_amd64.tar.gz"
+      sha256 "1c209461e677cb3c82179d3c28310fe6d9c1a86be591cfa0695e7fa75a5ebe73"
 
       define_method(:install) do
         bin.install "brico"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.1/brico_0.1.1_darwin_arm64.tar.gz"
-      sha256 "c88ab0caf9bcf58eb1972ca88f7e78ca7701bb6cf60c6a725614495f83b1aa7f"
+      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.2/brico_0.1.2_darwin_arm64.tar.gz"
+      sha256 "04ad96e6fad19f5952b1a992b5fc9a0b0dfa5b80b9aca4c6c7a5141b5e0c1d11"
 
       define_method(:install) do
         bin.install "brico"
@@ -29,15 +29,15 @@ class Brico < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.1/brico_0.1.1_linux_amd64.tar.gz"
-      sha256 "271633a3a299516882e1993346ab0b54c5c2abfee3c685156c7937425c2721c8"
+      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.2/brico_0.1.2_linux_amd64.tar.gz"
+      sha256 "4423cbb8cf155285a4b1773e8fb48f482df84b6434023c40e01a33676535ebd5"
       define_method(:install) do
         bin.install "brico"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.1/brico_0.1.1_linux_arm64.tar.gz"
-      sha256 "30dff13a2c07e8e8b1fbfe47c555f22c4148fd52f6b75cee32d8729ff1dd0b61"
+      url "https://github.com/PETITJEAN-SAS/brico-cli/releases/download/v0.1.2/brico_0.1.2_linux_arm64.tar.gz"
+      sha256 "ad8d0e395eeb9798216dfc49ad544d99ed512800e27e2d408bec7f90dbf08a42"
       define_method(:install) do
         bin.install "brico"
       end
